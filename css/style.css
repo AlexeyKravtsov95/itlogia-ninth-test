@@ -1,0 +1,36 @@
+:root {
+    --bs-primary: #14448A;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+}
+
+.btn-outline-primary {
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-primary);
+}
+
+.accordion-button, .accordion-button:not(.collapsed) {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.accordion-button:not(.collapsed)::after {
+    background-color: var(--bs-primary);
+    color: white;
+    background-image: url("../images/arrow.png");
+}
+
+.accordion-item {
+    border: none;
+}
+
+.accordion-body {
+    border: none;
+}
+
+.accordion-button::after {
+    background-image: url("../images/arrow.png");
+}
